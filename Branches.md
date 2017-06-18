@@ -6,7 +6,7 @@
 * All PR should be towards develop
 * PR from develop to master when Store Versions is ready 
 ### open_ebooks 
-* current open ebooks PlayStore V 1.1.2 
+* current open ebooks PlayStore **V 1.1.2** 
 * If any updates need to be done on open ebook before we offer open ebooks in SimplyE, this is the branch to submit PRs to  
 ### single_library 
 * last version before multi library was introduced 
