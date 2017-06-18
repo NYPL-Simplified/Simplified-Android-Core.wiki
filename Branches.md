@@ -3,7 +3,7 @@
 * only merge from develop when a new version makes it into the Stores
 ### develop 
 * current development branch 
-* All PR should be go towards develop
+* All PR should be towards develop
 * PR from develop to master when Store Versions is ready 
 ### open_ebooks 
 * current open ebooks PlayStore V 1.1.2 
